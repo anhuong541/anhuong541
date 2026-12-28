@@ -5,7 +5,7 @@
 </h1>
 <p align="center">
   <img src="https://img.shields.io/badge/Status-🌱_Leveling_Up-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Experience-3%2B_years-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Experience-4%2B_years-blue?style=for-the-badge" />
 </p>
 
 ![](./profile-3d-contrib/profile-green-animate.svg)
@@ -20,7 +20,7 @@
 
 ### 🌱 About Me
 
-Currently leveling up as a **Fullstack Developer**, with 3+ years of hands-on experience in the React ecosystem.
+Currently leveling up as a **Fullstack Developer**, with 4+ years of hands-on experience in the React ecosystem.
 
 I'm not away from the keyboard, you'll find me running or swimming 🏊‍♀️🏃‍♀️.
 
